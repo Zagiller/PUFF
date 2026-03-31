@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid">
+
+  <div class="card">
+    <img src="https://via.placeholder.com/150">
+    <h3>Ягоды</h3>
+    <p>260 ₴</p>
+    <div class="controls">
+      <button onclick="changeQty(0, -1)">-</button>
+      <span id="qty0">0</span>
+      <button onclick="changeQty(0, 1)">+</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/150">
+    <h3>Виноград</h3>
+    <p>260 ₴</p>
+    <div class="controls">
+      <button onclick="changeQty(1, -1)">-</button>
+      <span id="qty1">0</span>
+      <button onclick="changeQty(1, 1)">+</button>
+    </div>
+  </div>
+
+</div>
+
+<div class="cart" onclick="sendOrder()">
+  Корзина: <span id="cartCount">0</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
